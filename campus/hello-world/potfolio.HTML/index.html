@@ -1,5 +1,6 @@
  <!DOCTYPE html>
 <html lang="en">
+<script src="javascript.js"></script>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -33,6 +34,25 @@
      alt="Screenshot of my first HTML webpage">
     </section>
     </main>
+   <section>
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+        <p id="nameError"></p>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+        <p id="emailError"></p>
+
+        <label for="message">Message:</label>
+        <textarea id="message" required></textarea>
+        <p id="messageError"></p>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
 
 <footer>
     <p>Angel Gesualdo | 2026 My Personal Portfolio</p>
